@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 220" role="img" aria-label="Armour Infosec — Offensive Security, Done Responsibly">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f81f7"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="220" rx="16" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="819" height="219" rx="15.5" fill="none" stroke="#233149" stroke-width="1"/>
+  <!-- shield mark -->
+  <g transform="translate(56,54)">
+    <path d="M56 0 L108 20 V64 C108 96 84 116 56 128 C28 116 4 96 4 64 V20 Z" fill="none" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M34 62 L50 78 L82 42" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- wordmark -->
+  <text x="210" y="98" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#e6edf3">Armour Infosec</text>
+  <text x="212" y="138" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" fill="#8b98a9">Offensive security, done responsibly.</text>
+  <!-- tag row -->
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#2f81f7">
+    <text x="212" y="176">PENTESTING</text>
+    <text x="352" y="176">RED TEAM</text>
+    <text x="470" y="176">AD SECURITY</text>
+    <text x="612" y="176">TRAINING</text>
+  </g>
+</svg>
